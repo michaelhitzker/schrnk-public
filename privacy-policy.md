@@ -4,7 +4,7 @@ Last updated: March 15, 2026
 
 This Privacy Policy explains how `schrnk` handles information when you use the app.
 
-`schrnk` is designed to work without an account and to keep your wardrobe data on your device whenever possible.
+`schrnk` is designed to work without an account. Your wardrobe data, saved profile data, and generated outfit records are stored on your device.
 
 ## Information We Use
 
@@ -17,7 +17,7 @@ This Privacy Policy explains how `schrnk` handles information when you use the a
 - Optional location data used for weather-aware suggestions
 - Subscription and purchase status needed to unlock premium features
 
-Most of this information is stored locally on your device using Apple's on-device storage. `schrnk` does not require account creation to use the app.
+Your wardrobe data, saved profile data, and generated outfit records are stored locally on your device using Apple's on-device storage. Some data is also transmitted to third-party services when needed for purchases, weather, diagnostics, or AI preview generation. `schrnk` does not require account creation to use the app.
 
 ## How Information Is Used
 
@@ -32,7 +32,7 @@ Your information may be used to:
 
 ## Third-Party Services
 
-Depending on which features are enabled and how you use the app, `schrnk` may rely on third-party services:
+Depending on how you use the app, `schrnk` may rely on third-party services:
 
 ### Apple
 
@@ -48,7 +48,7 @@ If Firebase-backed app services are enabled in a build, limited technical inform
 
 ### OpenAI
 
-If AI outfit rendering is enabled on your device or in the build you are using, selected outfit photos, body reference images, and prompt text are sent to OpenAI to generate preview images.
+When you generate an outfit preview, selected outfit photos, body reference images, and prompt text are sent to OpenAI to generate the preview image.
 
 ### WeatherKit and Location Services
 
@@ -88,4 +88,3 @@ This Privacy Policy may be updated from time to time. When we make material chan
 ## Contact
 
 Questions about this Privacy Policy can be sent to [michael@spotfindr.app](mailto:michael@spotfindr.app).
-
